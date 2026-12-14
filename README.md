@@ -41,10 +41,11 @@ Phones, smart home and computer hardware.
 
 ## [Kids](Kids/README.md)
 
-Toys, fidgets and fun stuff for kids.
+Toys, fidgets, wall art and fun stuff for kids.
 
 - [Fidgets & Flexi](Kids/Fidgets-Flexi/README.md)
 - [Toys & Props](Kids/Toys-Props/README.md)
+- [Wall Art](Kids/Wall-Art/README.md)
 - [Accessories](Kids/Accessories/README.md)
 
 ## [Holidays](Holidays/README.md)

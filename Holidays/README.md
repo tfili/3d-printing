@@ -4,6 +4,6 @@
 
 Seasonal and holiday prints.
 
-- [Halloween](Halloween/README.md) (4)
-- [Christmas](Christmas/README.md) (4)
+- [Halloween](Halloween/README.md) (6)
+- [Christmas](Christmas/README.md) (13)
 - [Easter](Easter/README.md) (1)
